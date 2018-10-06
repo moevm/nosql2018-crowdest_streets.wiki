@@ -16,6 +16,10 @@
 * Пользователь нажимает кнопку "Очистить карту", после чего карта будет очищена.
 
 ### ***Макет интерфейса приложения***
+
+![screenshot of sample](https://github.com/koppeltatyana/nosql2018-crowdest_streets/blob/master/use_case_2.png)
+<br>
+
 ![screenshot of sample](https://github.com/koppeltatyana/nosql2018-crowdest_streets/blob/patch-1/use_case/1.png)
 <br>
 
