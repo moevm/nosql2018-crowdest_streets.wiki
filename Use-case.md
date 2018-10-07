@@ -22,7 +22,7 @@
 
 ### ***Макет интерфейса приложения***
 
-![https://github.com/koppeltatyana/nosql2018-crowdest_streets/blob/master/Use_case_2.png)
+![screenshot of sample](https://github.com/koppeltatyana/nosql2018-crowdest_streets/blob/master/Use_case_2.png)
 <br>
 
 ![screenshot of sample](https://github.com/koppeltatyana/nosql2018-crowdest_streets/blob/patch-1/use_case/1.png)
