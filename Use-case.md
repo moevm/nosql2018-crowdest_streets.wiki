@@ -22,11 +22,11 @@
 
 ### ***Макет интерфейса приложения***
 
-![screenshot of sample](https://github.com/koppeltatyana/nosql2018-crowdest_streets/blob/master/Use_case_2.png)
+![screenshot of sample](https://github.com/moevm/nosql2018-crowdest_streets/blob/master/use%20case/Use_case_2.png)
 Рис. 1. Главная страница
 <br>
 
-![screenshot of sample](https://github.com/koppeltatyana/nosql2018-crowdest_streets/blob/patch-1/use_case/1.png)
+![screenshot of sample](https://github.com/moevm/nosql2018-crowdest_streets/blob/master/use%20case/use_case_3.png)
 Рис. 1. Страница №2
 <br>
 
