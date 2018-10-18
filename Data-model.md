@@ -1,6 +1,6 @@
 ### Нереляционная модель данных
 #### Графическое представление
-![data_model](https://github.com/moevm/nosql2018-crowdest_streets/blob/master/data_model/md.png)
+![data_model](https://github.com/moevm/nosql2018-crowdest_streets/blob/master/data_model/md1.png)
 #### Описание назначений коллекций, типов данных и сущностей
 Модель данных включает в себя одну сущность - Улица. 
 
