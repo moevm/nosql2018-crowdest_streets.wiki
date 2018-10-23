@@ -1,6 +1,6 @@
 ### Нереляционная модель данных
 #### Графическое представление
-![data_model](https://github.com/moevm/nosql2018-crowdest_streets/blob/master/data_model/md1.png)
+![data_model](https://github.com/moevm/nosql2018-crowdest_streets/blob/master/data_model/md3.png)
 #### Описание назначений коллекций, типов данных и сущностей
 Модель данных включает в себя сущности трех типов - Way, Node, Id_location.
 Улица состоит из одного или нескольких отрезков (Way). Отрезок состоит в свою очередь из нескольких точек (Node), в количестве от 2 до 2000. Эти данные берутся из OpenstreetMap. Точка содержит нужные координаты для поиска соответствующих им location_id в Инстаграме, а по location_id можно узнать о публикациях и их количестве.
