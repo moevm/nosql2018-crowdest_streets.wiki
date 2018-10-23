@@ -71,7 +71,7 @@
 ### Модель данных для SQL СУБД
 
 #### Графическое представление
-![data_model2](https://github.com/moevm/nosql2018-crowdest_streets/blob/master/data_model/md2.png)
+![data_model2](https://github.com/moevm/nosql2018-crowdest_streets/blob/master/data_model/md4.png)
 #### Описание назначений коллекций, типов данных и сущностей
 Реляционная модель БД состоит из таблиц:
 * Street
